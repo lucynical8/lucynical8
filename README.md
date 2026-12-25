@@ -1,6 +1,4 @@
-<h2 align="center">yellow</h2>
-
----
+<h1 align="center">yellow</h1>
 
 <h3 align="center">idk wth im doing</h3>
 
